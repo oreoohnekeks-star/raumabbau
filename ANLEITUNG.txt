@@ -1,0 +1,23 @@
+JAR BAUEN (kostenlos, ohne Programme zu installieren)
+1. Auf github.com anmelden, "New repository", Namen wählen, erstellen.
+2. Diese ZIP entpacken und den INHALT des Ordners hochladen
+   ("uploading an existing file", alles hineinziehen, "Commit changes").
+3. Prüfen, ob .github/workflows/build.yml dabei ist. Versteckte Ordner fehlen oft.
+   Falls ja: "Add file" > "Create new file", als Namen .github/workflows/build.yml
+   eintippen und den Inhalt der Datei einfügen.
+4. Reiter "Actions" öffnen, warten bis der Lauf grün ist, unten "raumabbau-jar" laden.
+5. In der geladenen ZIP die raumabbau-1.0.0.jar (nicht "-sources") nehmen.
+
+INSTALLIEREN
+Fabric Loader für 1.21.11 installieren, dann in den mods-Ordner:
+raumabbau-1.0.0.jar und Fabric API für 1.21.11.
+
+BENUTZEN
+- Holzspitzhacke in der Hand: Linksklick = Punkt 1, Rechtsklick = Punkt 2.
+- Bessere Spitzhacke im Inventar, Bruchstein/Erde in der Schnellleiste.
+- Am besten oben auf dem Raum stehen. Taste R = Start/Stopp.
+- Fenster im Vordergrund lassen (ohne offenes Menü).
+
+GRENZEN
+- Truhen, Bedrock und Blöcke direkt an Lava bleiben stehen.
+- Die Wegfindung ist einfach: schwer erreichbare Blöcke werden übersprungen.

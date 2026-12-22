@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "raumabbau",
+  "version": "1.0.0",
+  "name": "Raumabbau",
+  "description": "Baut einen markierten Raum automatisch ab.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.raumabbau.Raumabbau"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
